@@ -20,6 +20,16 @@ This project is a small JavaFX app with unit tests and an optional UI test using
 ./gradlew uiTest
 ```
 
+### If you don't see a window
+By default, TestFX may run headless, and Gradle can skip the test if it's already up-to-date.
+
+Force it to run and show the window:
+```bash
+./gradlew uiTest --rerun-tasks -Dtestfx.headless=false -Dprism.order=sw
+```
+
+macOS note: you may need to grant Accessibility permissions to Terminal/IDE so TestFX can control the UI.
+
 ## What to explore next
 - Add validation rules in `GreetingService`
 - Add a max cap to `CounterModel`
