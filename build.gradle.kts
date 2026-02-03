@@ -14,7 +14,7 @@ java {
 
 javafx {
     version = "21.0.4"
-    modules = listOf("javafx.controls")
+    modules = listOf("javafx.controls", "javafx.fxml")
 }
 
 application {

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.javafxtutorial.AppController"
+      spacing="14">
+    <padding>
+        <Insets top="18" right="18" bottom="18" left="18" />
+    </padding>
+
+    <Label text="JavaFX + Unit Tests" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+    <HBox spacing="10">
+        <Label text="Name:" />
+        <TextField fx:id="nameField" id="nameField" promptText="Type your name" onAction="#handleGreet" />
+        <Button fx:id="greetButton" id="greetButton" text="Greet" onAction="#handleGreet" />
+    </HBox>
+
+    <Label fx:id="greetingOutput" id="greetingOutput" text="Say hi!" />
+
+    <Label fx:id="counterLabel" id="counterLabel" text="Count: 0" />
+
+    <HBox spacing="10">
+        <Button fx:id="decrementButton" id="decrementButton" text="-1" onAction="#handleDecrement" />
+        <Button fx:id="incrementButton" id="incrementButton" text="+1" onAction="#handleIncrement" />
+    </HBox>
+</VBox>
