@@ -17,7 +17,7 @@ This project is a small JavaFX app with unit tests and an optional UI test using
 
 ## Run UI tests (opens a window)
 ```bash
-./gradlew uiTest
+./gradlew uiTest --rerun-tasks
 ```
 
 ### If you don't see a window
